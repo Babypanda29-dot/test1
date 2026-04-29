@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SamBalu Restaurant | Luxury Dining Experience</title>
+  <meta name="description" content="SamBalu Restaurant offers premium dining, signature dishes, private events and elegant table reservations." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <h1>SamBalu</h1>
+    <p>Luxury Dining Experience</p>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <a href="#" class="logo">
+      <span>SamBalu</span>
+      <small>Restaurant</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reservation">Reserve</a>
+      <a href="admin.html" class="admin-link">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow" id="heroEyebrow">Fine dining in premium style</p>
+        <h1 id="heroTitle">Taste the Art of Luxury Dining</h1>
+        <p id="heroSubtitle">
+          Welcome to SamBalu Restaurant — handcrafted flavours, elegant ambience and warm hospitality for unforgettable moments.
+        </p>
+        <div class="hero-actions" id="heroActions">
+          <a href="#reservation" class="btn primary magnetic">Reserve Table</a>
+          <a href="#menu" class="btn secondary magnetic">Explore Menu</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+        Scroll
+      </div>
+    </section>
+
+    <section class="stats section-padding">
+      <div class="stat-card" data-aos="fade-up">
+        <h3>12+</h3>
+        <p>Signature Dishes</p>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>4.8★</h3>
+        <p>Guest Rating</p>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>8K+</h3>
+        <p>Happy Customers</p>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>24/7</h3>
+        <p>Event Booking</p>
+      </div>
+    </section>
+
+    <section class="about section-padding" id="about">
+      <div class="section-text" data-aos="fade-right">
+        <p class="eyebrow">Our Story</p>
+        <h2>Where tradition meets modern taste</h2>
+        <p>
+          SamBalu Restaurant blends authentic Indian flavours with modern fine-dining presentation.
+          From family celebrations to premium dinner dates, every plate is prepared with detail, freshness and care.
+        </p>
+        <div class="about-points">
+          <span>Fresh ingredients</span>
+          <span>Chef-crafted recipes</span>
+          <span>Elegant ambience</span>
+        </div>
+      </div>
+
+      <div class="about-visual" data-aos="fade-left">
+        <div class="image-card image-card-one"></div>
+        <div class="image-card image-card-two"></div>
+      </div>
+    </section>
+
+    <section class="menu section-padding" id="menu">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="eyebrow">Chef Selection</p>
+        <h2>Premium Menu</h2>
+        <p>Curated dishes made for comfort, celebration and unforgettable flavour.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="food-card" data-aos="zoom-in">
+          <div class="food-img biryani"></div>
+          <div class="food-content">
+            <h3>Royal Dum Biryani</h3>
+            <p>Fragrant basmati rice, slow-cooked spices and tender pieces.</p>
+            <strong>₹249</strong>
+          </div>
+        </article>
+
+        <article class="food-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="food-img paneer"></div>
+          <div class="food-content">
+            <h3>Paneer Tikka Platter</h3>
+            <p>Smoky grilled paneer with mint chutney and fresh salad.</p>
+            <strong>₹219</strong>
+          </div>
+        </article>
+
+        <article class="food-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="food-img pasta"></div>
+          <div class="food-content">
+            <h3>Creamy Alfredo Pasta</h3>
+            <p>Silky sauce, herbs and premium cheese finish.</p>
+            <strong>₹199</strong>
+          </div>
+        </article>
+
+        <article class="food-card" data-aos="zoom-in">
+          <div class="food-img burger"></div>
+          <div class="food-content">
+            <h3>Smoked Cheese Burger</h3>
+            <p>Soft bun, crispy patty, cheese and signature sauce.</p>
+            <strong>₹179</strong>
+          </div>
+        </article>
+
+        <article class="food-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="food-img dessert"></div>
+          <div class="food-content">
+            <h3>Chocolate Lava Dessert</h3>
+            <p>Warm chocolate core with a premium dessert finish.</p>
+            <strong>₹149</strong>
+          </div>
+        </article>
+
+        <article class="food-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="food-img mocktail"></div>
+          <div class="food-content">
+            <h3>Golden Mint Mocktail</h3>
+            <p>Refreshing mint, citrus and sparkling chilled blend.</p>
+            <strong>₹129</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="specials section-padding" id="specials">
+      <div class="special-card" data-aos="fade-up">
+        <div>
+          <p class="eyebrow">Weekend Special</p>
+          <h2>Royal Family Feast</h2>
+          <p>Perfect for groups: biryani, starters, breads, curries, desserts and signature drinks.</p>
+        </div>
+        <a href="#reservation" class="btn primary magnetic">Book Feast</a>
+      </div>
+    </section>
+
+    <section class="gallery section-padding" id="gallery">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="eyebrow">Ambience</p>
+        <h2>Gallery</h2>
+        <p>Tap any frame to view it in cinematic lightbox mode.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item g1" data-aos="fade-up"></div>
+        <div class="gallery-item g2" data-aos="fade-up" data-aos-delay="100"></div>
+        <div class="gallery-item g3" data-aos="fade-up" data-aos-delay="200"></div>
+        <div class="gallery-item g4" data-aos="fade-up"></div>
+        <div class="gallery-item g5" data-aos="fade-up" data-aos-delay="100"></div>
+        <div class="gallery-item g6" data-aos="fade-up" data-aos-delay="200"></div>
+      </div>
+    </section>
+
+    <section class="testimonials section-padding">
+      <div class="section-heading" data-aos="fade-up">
+        <p class="eyebrow">Guest Love</p>
+        <h2>What customers say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial" data-aos="fade-up">
+          <p>“The ambience feels premium and the biryani was outstanding. Great place for celebrations.”</p>
+          <h4>Arjun Kumar</h4>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="100">
+          <p>“Beautiful presentation, polite service and a very classy dinner experience.”</p>
+          <h4>Meera S</h4>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="200">
+          <p>“A perfect restaurant website project. The booking system works cleanly.”</p>
+          <h4>Client Review</h4>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation section-padding" id="reservation">
+      <div class="section-text" data-aos="fade-right">
+        <p class="eyebrow">Reservation</p>
+        <h2>Book your table</h2>
+        <p>
+          Reserve your table in seconds. Your booking will be saved to the backend and visible in the admin page.
+        </p>
+      </div>
+
+      <form class="booking-form" id="bookingForm" data-aos="fade-left">
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Full Name *" required />
+          <input type="email" id="email" placeholder="Email Address *" required />
+        </div>
+
+        <div class="form-row">
+          <input type="tel" id="phone" placeholder="Phone Number *" required />
+          <input type="number" id="guests" min="1" max="30" placeholder="Guests *" required />
+        </div>
+
+        <div class="form-row">
+          <input type="date" id="date" required />
+          <input type="time" id="time" required />
+        </div>
+
+        <select id="occasion">
+          <option value="Dining">Dining</option>
+          <option value="Birthday">Birthday</option>
+          <option value="Anniversary">Anniversary</option>
+          <option value="Business Meeting">Business Meeting</option>
+          <option value="Family Feast">Family Feast</option>
+        </select>
+
+        <textarea id="message" placeholder="Special request"></textarea>
+
+        <button type="submit" class="btn primary magnetic">Confirm Booking</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h2>SamBalu Restaurant</h2>
+      <p>Luxury taste. Warm service. Memorable moments.</p>
+    </div>
+    <div>
+      <p>Chennai, Tamil Nadu</p>
+      <p>+91 98765 43210</p>
+      <p>sambalu@example.com</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button id="closeLightbox">×</button>
+    <div id="lightboxImage"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
